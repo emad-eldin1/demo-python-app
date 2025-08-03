@@ -1,0 +1,64 @@
+# Python virtual environment
+venv/
+ENV/
+env/
+*.pyc
+__pycache__/
+
+# VSCode and editor configs (optional, but common)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+*.log
+docker-compose.override.yml
+docker-compose*.env
+.docker/
+**/.env         # General env files (be careful with this)
+
+# GitHub Actions
+# Ignore temporary files or caches if used by custom actions
+.github/workflows/*.secrets.yml
+.github/secrets/
+.github/.env        # If you temporarily store secrets here for local tests
+
+# Secrets
+secrets.env
+*.key
+*.pem
+*.crt
+*.pfx
+*.enc
+.env
+.env.*
+*.env.local
+*.secret
+*.token
+*.bak
+*.old
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.pid
+
+# Test/coverage
+.coverage
+htmlcov/
+.tox/
+pytest_cache/
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Build and distribution
+build/
+dist/
+*.egg-info/

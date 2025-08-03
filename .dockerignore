@@ -1,0 +1,61 @@
+# Don't include Python virtual environments
+venv/
+ENV/
+env/
+
+# Bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+
+# Git files and history
+.git/
+.gitignore
+
+# Docker config
+Dockerfile*
+.dockerignore
+docker-compose*.yml
+.docker/
+
+# GitHub Actions
+.github/
+!github/workflows/*.yml  # Include workflows if needed
+
+# Secrets and environment files
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.crt
+*.pfx
+*.secret
+*.token
+*.bak
+
+# Logs
+*.log
+logs/
+
+# Editors and system files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Tests and coverage
+.coverage
+htmlcov/
+.tox/
+pytest_cache/
+.cache/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
