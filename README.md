@@ -2,6 +2,6 @@
 
 ## this is for the last session 
 ```
-Good Luck !
+Good Luck Updated CICD !
 ```
 
